@@ -2,3 +2,4 @@
 streamlit
 snowflake-snowpark-python
 pyarrow>=14.0.1,<24
+requests

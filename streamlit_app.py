@@ -23,6 +23,7 @@ if ingredients_list:
     ingredients_string = ''
     for ingredients in ingredients_list:
         ingredients_string +=ingredients+' '
+        st.subheader(fruit_chosen+' Nutrition Information')
         smoothiefroot_response = requests.get(
         "https://my.smoothiefroot.com/api/fruit/watermelon",
         timeout=10
